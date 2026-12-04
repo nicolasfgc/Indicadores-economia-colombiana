@@ -5923,6 +5923,7 @@ fecha,id_serie,medida,valor
 2026-10-01,UVR,promedio,419.7038
 2026-11-01,CDT_90,fin_mes,10.61
 2026-11-01,CDT_90,promedio,10.7326
+2026-11-01,DTF_90,promedio,10.73
 2026-11-01,IBR_1M,fin_mes,11.477
 2026-11-01,IBR_1M,promedio,11.4593
 2026-11-01,IBR_3M,fin_mes,11.695
